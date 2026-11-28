@@ -1,5 +1,3 @@
-
-
 # K.R. MANGALAM UNIVERSITY | B.Tech CSE | LEARNING ROADMAP
 
 **Specialisation Track (Semester 5 onwards):** Track B - AI / ML (closest match to my B.Tech CSE AIML specialisation)
@@ -12,6 +10,7 @@
 
 ## SEMESTER 1 (Current) - FOUNDATIONS
 **University subjects:** Basics Of Electronics & Digital Logic Gates, Probability, Statistics & Linear Algebra, Programming For Problem Solving Using Python, Web Dev I (HTML, CSS, JS Basics), CS Fundamentals & Career Pathways
+
 - **Core Skills:** Python basics, Linux terminal, Git/GitHub, binary number systems
 - **Projects:** CSE103 Lab Portfolio, GitHub profile README
 - **Certifications:** HackerRank Python (Basic) - attempt before Semester 2 begins
@@ -25,6 +24,7 @@
 
 ## SEMESTER 2 - CORE COMPUTER SCIENCE
 **University subjects:** [add your actual Semester 2 subjects]
+
 - **Core Skills:** Data Structures: arrays, linked lists, stacks, queues, trees
 - **Languages:** Python OOP (classes, inheritance, file I/O), C++ basics
 - **Projects:** DSA Implementation Repository - code at least 5 data structures from scratch with README
@@ -33,6 +33,7 @@
 
 ## SEMESTER 3 - INTERMEDIATE
 **University subjects:** [add your actual Semester 3 subjects]
+
 - **Core Skills:** Databases (MySQL, SQL joins, indexes), Web basics (HTML + CSS + JavaScript)
 - **Theory:** DBMS, Computer Networks, Operating Systems concepts
 - **Projects:** Student Record Management System (Python + MySQL)
@@ -41,6 +42,7 @@
 
 ## SEMESTER 4 - INTERMEDIATE-ADVANCED
 **University subjects:** [add your actual Semester 4 subjects]
+
 - **Core Skills:** Web framework (Flask or Django), REST API development
 - **Theory:** Design & Analysis of Algorithms, Software Engineering
 - **Projects:** Full-stack mini-project, e.g. Task Manager App (Flask + SQLite + HTML/CSS)
@@ -49,6 +51,7 @@
 
 ## SEMESTER 5 - SPECIALISATION (Track B - AI / ML)
 **University subjects:** [add your actual Semester 5 subjects]
+
 - **Core Skills:** NumPy, Pandas, Scikit-learn, Kaggle competitions, Jupyter Notebook
 - **Projects:** 2 specialisation projects with live demo and full documentation
 - **Internship Target:** a 2-month summer internship (start applying and networking in Semester 4)
@@ -56,6 +59,7 @@
 
 ## SEMESTER 6 - INDUSTRY READY
 **University subjects:** [add your actual Semester 6 subjects]
+
 - **Capstone:** Major team project (3-4 members) with industry or faculty mentor
 - **Resume:** 2-page version: 3+ projects, 1 internship, key certifications
 - **Portfolio:** GitHub 5+ pinned repos | LinkedIn 300+ connections
