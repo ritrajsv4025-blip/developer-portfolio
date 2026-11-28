@@ -2,7 +2,7 @@
 
 # K.R. MANGALAM UNIVERSITY | B.Tech CSE | LEARNING ROADMAP
 
-**Specialisation Track (Semester 5 onwards):** Track B - Data Science & AI/ML
+**Specialisation Track (Semester 5 onwards):** Track B - AI / ML (closest match to my B.Tech CSE AIML specialisation)
 
 **Mentor I plan to approach:** Ankit Srivastava (Faculty)
 
@@ -47,7 +47,7 @@
 - **Certifications:** AWS Cloud Practitioner Essentials (free on AWS Skill Builder)
 - **Platforms:** LeetCode Medium (30 problems target), HackerRank Problem Solving
 
-## SEMESTER 5 - SPECIALISATION (Track B - Data Science & AI/ML)
+## SEMESTER 5 - SPECIALISATION (Track B - AI / ML)
 **University subjects:** [add your actual Semester 5 subjects]
 - **Core Skills:** NumPy, Pandas, Scikit-learn, Kaggle competitions, Jupyter Notebook
 - **Projects:** 2 specialisation projects with live demo and full documentation
