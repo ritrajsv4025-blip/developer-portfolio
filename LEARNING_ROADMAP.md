@@ -3,13 +3,15 @@
 # K.R. MANGALAM UNIVERSITY | B.Tech CSE | LEARNING ROADMAP
 
 **Specialisation Track (Semester 5 onwards):** Track B - Data Science & AI/ML
-**Mentor I plan to approach:** [faculty member / senior student name]
+
+**Mentor I plan to approach:** Ankit Srivastava (Faculty)
+
 **Personal project idea I am excited about:** AI-powered smart vacuum cleaner (for home, shop, cafe and hotel use)
 
 ---
 
 ## SEMESTER 1 (Current) - FOUNDATIONS
-**University subjects:** CSE103 (lab), Electronics & Digital Logic Gates, [add remaining Semester 1 subjects]
+**University subjects:** Basics Of Electronics & Digital Logic Gates, Probability, Statistics & Linear Algebra, Programming For Problem Solving Using Python, Web Dev I (HTML, CSS, JS Basics), CS Fundamentals & Career Pathways
 - **Core Skills:** Python basics, Linux terminal, Git/GitHub, binary number systems
 - **Projects:** CSE103 Lab Portfolio, GitHub profile README
 - **Certifications:** HackerRank Python (Basic) - attempt before Semester 2 begins
